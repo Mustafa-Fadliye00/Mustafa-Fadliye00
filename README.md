@@ -13,7 +13,7 @@ I am a second-year **Computer Engineering** student at **Niğde Ömer Halisdemir
 ---
 
 ### 🛠️ Languages & Technologies
-- **Languages:** C, C++, Python, Java, JavaScript, HTML, CSS
+- **Languages:**  Python
 - **Tools:** Git, GitHub, VS Code
 
 ---
