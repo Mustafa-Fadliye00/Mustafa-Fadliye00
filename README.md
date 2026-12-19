@@ -5,7 +5,7 @@ I am a second-year **Computer Engineering** student at **Niğde Ömer Halisdemir
 ---
 
 ### 🚀 About Me
-- 🎓 **Education:** B.Sc. in Computer Engineering — Niğde Ömer Halisdemir University
+- 🎓 **Education:** Second-Year Student in Computer Engineering — Niğde Ömer Halisdemir University
 - 💻 **Focus Areas:** Software Development, Algorithms, Data Structures, and Web/App Development
 - 🌱 **Currently Learning:** Expanding my programming skills and building open-source projects
 - 🌍 **Location:** Niğde, Türkiye
